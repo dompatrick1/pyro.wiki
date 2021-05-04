@@ -22,4 +22,4 @@ This page will hold all features
 - audio player
 
 
-![](![PYRO-home-login-signup](https://user-images.githubusercontent.com/72318026/117068703-a29d8b00-acf9-11eb-881f-0d5265c93165.png))
+![](https://user-images.githubusercontent.com/72318026/117068847-c660d100-acf9-11eb-9a63-40f511821dd3.png)
