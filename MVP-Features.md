@@ -12,6 +12,7 @@
 - A user can see 3-4 of their most played albums
 
 ## 3. Follow users
+- a user can search all users by name
 - a user can follow another user
 - The user can see the most recent album listened to by the users they are following
 
