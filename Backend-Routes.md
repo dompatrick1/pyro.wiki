@@ -1,7 +1,6 @@
 # API-Routes
 
 ## Albums
-* An authorized user can get all or a single album
       
       * GET all albums       /api/albums
       * GET one album       /api/albums/:id
