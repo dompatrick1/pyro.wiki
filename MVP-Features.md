@@ -11,11 +11,11 @@
 - A user can search all albums by title an/or artist
 - A user can see 3-4 of their most played albums
 
-## 3. follow users
+## 3. Follow users
 - a user can follow another user
 - The user can see the most recent album listened to by the users they are following
 
-## 4. playlists
+## 4. Playlists
 - a user can create a custom playlist
 - the user can add and remove albums from the playlist
 
