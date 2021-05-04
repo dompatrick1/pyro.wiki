@@ -11,6 +11,7 @@ This page displays a log-in form:
 And a sign-up form
      
      * POST  /signup
+![](https://user-images.githubusercontent.com/72318026/117068847-c660d100-acf9-11eb-9a63-40f511821dd3.png)
 
 ## /user/:id
 
@@ -22,4 +23,3 @@ This page will hold all features
 - audio player
 
 
-![](https://user-images.githubusercontent.com/72318026/117068847-c660d100-acf9-11eb-9a63-40f511821dd3.png)
