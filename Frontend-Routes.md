@@ -21,5 +21,6 @@ This page will hold all features
 - following
 - top albums
 - audio player
+
 ![](https://user-images.githubusercontent.com/72318026/117069061-09bb3f80-acfa-11eb-9ad0-8a42c0d59ffa.png)
 
