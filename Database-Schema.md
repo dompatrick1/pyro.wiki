@@ -1,3 +1,6 @@
+https://dbdiagram.io/d/6091711fb29a09603d135804
+
+
 # Users
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
